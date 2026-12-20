@@ -13,11 +13,12 @@ export default function Resume() {
               <Col md={6} className="resume-left">
                 {resumeleft.left.title.map((head) => {
                   return (
-                    <>
+                    <React.Fragment key={head}>
                       <h3 className="resume-title">{head}</h3>
                       {resumeleft.left.data.map((res) => {
                         return (
                           <Resumecontent
+                            key={res.title}
                             title={res.title}
                             subtitle={res.subtitle}
                             date={res.date}
@@ -25,7 +26,7 @@ export default function Resume() {
                           ></Resumecontent>
                         );
                       })}
-                    </>
+                    </React.Fragment>
                   );
                 })}
               </Col>
@@ -34,11 +35,12 @@ export default function Resume() {
               <Col md={6} className="resume-right">
                 {resumeright.right.map((head) => {
                   return (
-                    <>
+                    <React.Fragment key={head.title}>
                       <h3 className="resume-title">{head.title}</h3>
-                      {head.data.map((info) => {
+                      {head.data.map((info, k) => {
                         return (
                           <Resumecontent
+                            key={k}
                             title={info.title}
                             subtitle={info.subtitle}
                             date={info.date}
@@ -46,7 +48,7 @@ export default function Resume() {
                           ></Resumecontent>
                         );
                       })}
-                    </>
+                    </React.Fragment>
                   );
                 })}
               </Col>

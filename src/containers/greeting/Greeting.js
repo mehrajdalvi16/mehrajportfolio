@@ -26,16 +26,16 @@ export default function Greeting(props) {
                 <Typewriter
                   onInit={(typewriter) => {
                     typewriter
-                      .typeString("Data Scientist(NLP)")
+                      .typeString("Real-Time Data Monitoring Analyst")
                       .pauseFor(200)
                       .deleteAll()
-                      .typeString("Web Developer")
+                      .typeString("Data & Technology Enthusiast")
                       .pauseFor(200)
                       .deleteAll()
-                      .typeString("UI/UX Designer")
+                      .typeString("Aspiring SOC Analyst")
                       .pauseFor(200)
                       .deleteAll()
-                      .typeString("IT Engineer")
+                      .typeString("Python & Data Analysis")
                       .pauseFor(200)
                       .start();
                   }}
@@ -49,16 +49,19 @@ export default function Greeting(props) {
                 className="greeting-text-span subTitle"
                 style={{ color: theme.text }}>
                 <div className="entities">
-                  A <mark data-entity="noun">Data Science practitioner</mark>{" "}
-                  who thrives to{" "}
-                  <mark data-entity="verb">leverage Startups</mark> using
-                  AI-based solutions along with{" "}
-                  <mark data-entity="skill">Web Development</mark> and a blend
-                  of <mark data-entity="freelance">UI/UX Designing</mark>
+                  Working in <mark data-entity="noun">real-time data monitoring</mark>,
+                  I focus on{" "}
+                  <mark data-entity="verb">
+                    data accuracy and anomaly identification
+                  </mark>
+                  , <mark data-entity="skill">initial troubleshooting</mark>{" "}
+                  and escalation, while building skills in{" "}
+                  <mark data-entity="freelance">cybersecurity and SOC operations</mark>
                 </div>
               </span>
               <CompetitiveSites logos={competitiveSites.competitiveSites} />
               <div className="button-greeting-div">
+                <Button text="View my projects" href="/projects" />
                 <Button text="Contact me" href="/contact" />
                 <Button
                   text="See my resume"

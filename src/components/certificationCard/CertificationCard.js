@@ -15,27 +15,38 @@ class CertificationCard extends Component {
               className="cert-header"
               style={{ backgroundColor: certificate.color_code }}
             >
-              <img
-                className="logo_img"
-                src={require(`../../assets/certificates/${certificate.logo_path}`)}
-                alt={certificate.alt_name}
-              />
+              {certificate.logo_path ? (
+                <img
+                  className="logo_img"
+                  src={require(`../../assets/certificates/${certificate.logo_path}`)}
+                  alt={certificate.alt_name}
+                />
+              ) : (
+                <h2
+                  className="logo_img"
+                  style={{ color: "white", textAlign: "center", margin: 0 }}
+                >
+                  {certificate.issuer}
+                </h2>
+              )}
             </div>
           </div>
           <div className="cert-body">
             <h2 className="cert-body-title" style={{ color: theme.text }}>
               {certificate.title}
-              <a
-                style={{ color: theme.text }}
-                href={certificate.certificate_link}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i
-                  className={`fas fa-external-link-alt`}
-                  style={{ paddingLeft: "10px" }}
-                ></i>
-              </a>
+              {certificate.certificate_link && (
+                <a
+                  style={{ color: theme.text }}
+                  href={certificate.certificate_link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i
+                    className={`fas fa-external-link-alt`}
+                    style={{ paddingLeft: "10px" }}
+                  ></i>
+                </a>
+              )}
             </h2>
             <h3 className="cert-body-subtitle" style={{ color: theme.orange }}>
               {certificate.subtitle}

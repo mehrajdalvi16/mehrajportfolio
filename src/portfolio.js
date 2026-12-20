@@ -4,11 +4,11 @@ const settings = {
 
 //SEO Related settings
 const seo = {
-  title: "Mehraj Dalvi | Portfolio",
+  title: "Mehraj Dalvi | Real-Time Data Monitoring Analyst & Aspiring SOC Analyst",
   description:
-    "A Data Science practitioner who thrives to leverage startups with AI based solutions with a blend of UI/UX and Software ",
+    "Mehraj Dalvi is a Real-Time Data Monitoring Analyst in Mumbai working with data accuracy, anomaly identification and troubleshooting, and building skills towards a SOC Analyst role.",
   og: {
-    title: "Mehraj Portfolio",
+    title: "Mehraj Dalvi | Real-Time Data Monitoring Analyst",
     type: "website",
     url: "",
   },
@@ -19,8 +19,19 @@ const greeting = {
   title: "Hii!",
   sub: "Mehraj Dalvi",
   logo_name: "Mehraj Dalvi",
+  // Old resume link. Replace with an updated resume (see README).
   resumeLink:
     "https://drive.google.com/file/d/1zC917P-Va45YA32_fL2PhKf1K8P5t6U3/view",
+};
+
+// About section on the home page
+const about = {
+  title: "About Me",
+  paragraphs: [
+    "My day-to-day work is watching real-time dashboards, checking that the data is accurate, and catching what looks wrong before it becomes a bigger problem. When something is outside my scope, I escalate it to Tier 1 with the context they need.",
+    "I have a B.Sc. in Computer Science and a background across ecommerce data validation, service operations and media. That mix taught me to work carefully with data and keep processes moving.",
+    "I'm now studying cybersecurity and security operations with the goal of becoming a SOC Analyst (L1). I'll publish labs and write-ups on the Projects page as I complete them.",
+  ],
 };
 
 // home logos
@@ -29,27 +40,15 @@ const competitiveSites = {
     {
       siteName: "Github",
       iconifyClassname: "simple-icons:github",
-      style: {
-        color: "white",
-      },
+      style: { color: "white" },
       profileLink: "https://github.com/mehrajdalvi16",
     },
-
     {
       siteName: "LinkedIn",
       iconifyClassname: "simple-icons:linkedin",
-      style: {
-        color: "#0077b5",
-      },
-      profileLink: "https://www.linkedin.com/in/mehraj-dalvi-920804254",
-    },
-    {
-      siteName: "HashNode",
-      iconifyClassname: "simple-icons:hashnode",
-      style: {
-        color: "#2962ff",
-      },
-      profileLink: "",
+      style: { color: "#0077b5" },
+      // Your brief gave /in/mehrajdalvi; the old site used /in/mehraj-dalvi-920804254. Confirm which works.
+      profileLink: "https://linkedin.com/in/mehrajdalvi",
     },
   ],
 };
@@ -58,168 +57,54 @@ const competitiveSites = {
 const skills = {
   data: [
     {
-      title: "Data Science & Analysis",
+      title: "Programming & Data",
       fileName: "DataScienceImg",
       skills: [
-        "⚡ Learning to develop models for deep learning and statistical use cases",
-        "⚡ Gaining experience with Computer Vision using OpenCV and NLP projects",
-        "⚡ Developing skills in data cleaning, processing, and analysis with Pandas, Tableau, and PowerBI",
-        "⚡ Exploring text-to-speech technologies and voice cloning",
+        "⚡ Writing Python for data cleaning, validation and analysis with Pandas",
+        "⚡ Collecting web data with BeautifulSoup and querying data with SQL",
+        "⚡ Building web pages with HTML, CSS and PHP",
       ],
       softwareSkills: [
-        {
-          skillName: "Tensorflow",
-          fontAwesomeClassname: "logos-tensorflow",
-          style: {
-            backgroundColor: "transparent",
-          },
-        },
-        {
-          skillName: "PyTorch",
-          fontAwesomeClassname: "logos-pytorch",
-          style: {
-            backgroundColor: "transparent",
-          },
-        },
-        {
-          skillName: "Python",
-          fontAwesomeClassname: "ion-logo-python",
-          style: {
-            backgroundColor: "transparent",
-            color: "#3776AB",
-          },
-        },
-        {
-          skillName: "Pandas",
-          fontAwesomeClassname: "simple-icons:pandas",
-          style: {
-            backgroundColor: "transparent",
-            color: "#3776AB",
-          },
-        },
-        {
-          skillName: "NumPy",
-          fontAwesomeClassname: "logos-numpy",
-          style: {
-            backgroundColor: "transparent",
-          },
-        },
-        {
-          skillName: "Tableau",
-          fontAwesomeClassname: "logos-tableau",
-          style: {
-            backgroundColor: "transparent",
-          },
-        },
+        { skillName: "Python", fontAwesomeClassname: "simple-icons:python", style: { color: "#3776AB" } },
+        { skillName: "Pandas", fontAwesomeClassname: "simple-icons:pandas", style: { color: "#3776AB" } },
+        { skillName: "HTML5", fontAwesomeClassname: "simple-icons:html5", style: { color: "#E34F26" } },
+        { skillName: "CSS3", fontAwesomeClassname: "simple-icons:css3", style: { color: "#1572B6" } },
+        { skillName: "PHP", fontAwesomeClassname: "simple-icons:php", style: { color: "#777BB4" } },
       ],
     },
     {
-      title: "Web Development",
-      fileName: "FullStackImg",
-      skills: [
-        "⚡ Building responsive websites using HTML5, CSS3, BootStrap5, ReactJS & NodeJS",
-        "⚡ Creating application backend in Node, Flask & Streamlit",
-        "⚡ Having experience in Domain & Hosting using Netlify, Vercel, Heroku & Hostinger",
-      ],
-      softwareSkills: [
-        {
-          skillName: "HTML5",
-          fontAwesomeClassname: "simple-icons:html5",
-          style: {
-            color: "#E34F26",
-          },
-        },
-        {
-          skillName: "CSS3",
-          fontAwesomeClassname: "fa-css3",
-          style: {
-            color: "#1572B6",
-          },
-        },
-        {
-          skillName: "Sass",
-          fontAwesomeClassname: "simple-icons:sass",
-          style: {
-            color: "#CC6699",
-          },
-        },
-        {
-          skillName: "BootStrap",
-          fontAwesomeClassname: "logos-bootstrap",
-          style: {
-            color: "#CC6699",
-          },
-        },
-        {
-          skillName: "JavaScript",
-          fontAwesomeClassname: "simple-icons:javascript",
-          style: {
-            backgroundColor: "#000000",
-            color: "#F7DF1E",
-          },
-        },
-        {
-          skillName: "ReactJS",
-          fontAwesomeClassname: "simple-icons:react",
-          style: {
-            color: "#61DAFB",
-          },
-        },
-        {
-          skillName: "NodeJS",
-          fontAwesomeClassname: "simple-icons:node-dot-js",
-          style: {
-            color: "#339933",
-          },
-        },
-        {
-          skillName: "NPM",
-          fontAwesomeClassname: "simple-icons:npm",
-          style: {
-            color: "#CB3837",
-          },
-        },
-      ],
-    },
-    {
-      title: "UI/UX Design",
+      title: "Data & Productivity Tools",
       fileName: "DesignImg",
       skills: [
-        "⚡ Designing highly attractive user interfaces for mobile and web applications",
-        "⚡ Customizing logo designs and building logos from scratch",
-        "⚡ Creating the flow of application functionalities to optimize user experience",
-        "⚡ Applying latest Design principles and experienced in product wireframing",
+        "⚡ Organising and validating data in Microsoft Excel",
+        "⚡ Building dashboards and visualisations with Power BI and Tableau",
+        "⚡ Checking data for accuracy and consistency",
       ],
       softwareSkills: [
-        {
-          skillName: "Adobe XD",
-          fontAwesomeClassname: "simple-icons:adobexd",
-          style: {
-            color: "#FF2BC2",
-          },
-        },
-        {
-          skillName: "Adobe Illustrator",
-          fontAwesomeClassname: "simple-icons:adobeillustrator",
-          style: {
-            color: "#FF7C00",
-          },
-        },
-        {
-          skillName: "Adobe Photoshop",
-          fontAwesomeClassname: "simple-icons:adobephotoshop",
-          style: {
-            color: "#2fa3f7",
-          },
-        },
-        {
-          skillName: "Figma",
-          fontAwesomeClassname: "simple-icons:figma",
-          style: {
-            color: "#F24E1E",
-          },
-        },
+        { skillName: "Microsoft Excel", fontAwesomeClassname: "simple-icons:microsoftexcel", style: { color: "#217346" } },
+        { skillName: "Power BI", fontAwesomeClassname: "simple-icons:powerbi", style: { color: "#F2C811" } },
+        { skillName: "Tableau", fontAwesomeClassname: "logos-tableau", style: { backgroundColor: "transparent" } },
       ],
+    },
+    {
+      title: "Monitoring & IT Support",
+      fileName: "FullStackImg",
+      skills: [
+        "⚡ Monitoring real-time dashboards and alerts",
+        "⚡ Identifying anomalies and running initial troubleshooting",
+        "⚡ Escalating unresolved issues to Tier 1 with clear context",
+        "⚡ Windows troubleshooting and basic networking",
+      ],
+      softwareSkills: [],
+    },
+    {
+      title: "Cybersecurity Learning",
+      fileName: "DesignImg",
+      skills: [
+        "⚡ Currently studying SIEM monitoring, network traffic analysis, phishing investigation and alert enrichment with Python",
+        "⚡ Tools will be listed here once I've practised them in a published lab",
+      ],
+      softwareSkills: [],
     },
   ],
 };
@@ -228,234 +113,148 @@ const skills = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "My projects makes use of vast variety of latest technology tools. My best experience is to create Data Science projects and deploy them to web applications using cloud infrastructure.",
+    "Data analysis, internal tooling and web projects, plus the cybersecurity labs I'm building towards a SOC Analyst role.",
+};
+
+const labsHeader = {
+  title: "Cybersecurity Learning & Labs",
+  description:
+    "Planned projects. Each one is marked completed only once it has a published write-up.",
 };
 
 //project cards
-// colors:[primary,secondary,success,danger,warning,info,light,dark,]
+// Leave link/code empty if there isn't one: the icon is hidden. img_path is optional.
 const projectcards = {
   list: [
     {
-      title: "TEATH",
-      img_path: "project-06.png",
+      title: "iDetect: AI-Assisted Data Error Checking",
       description:
-        "A WebApp for Extracting Text from Images and applying various thresholding methods with sentiment analysis using TextBlob",
+        "An internal applet I built on my company's Daisy platform to help check data for accuracy errors. It is now part of my team's workflow and reduced the time needed for this check by roughly 50%. Internal company work, so there is no public code or demo.",
       tags: [
-        {
-          lang: "python",
-          color: "#004782",
-        },
-        {
-          lang: "TextBlob",
-          color: "#820032",
-        },
-        {
-          lang: "OpenCV",
-          color: "#00a100",
-        },
-        {
-          lang: "Streamlit",
-          color: "#ff4b4b",
-        },
-        {
-          lang: "Heroku",
-          color: "#3c0095",
-        },
+        { lang: "internal company work", color: "red" },
+        { lang: "in team use", color: "#00a100" },
+        { lang: "Daisy platform", color: "#004782" },
+        { lang: "data validation", color: "#820032" },
       ],
-      link: "https://teath.herokuapp.com ",
-      code: "https://github.com/rohankokkula/TEATH",
+      link: "",
+      code: "",
       linkcolor: "white",
     },
+    {
+      title: "Flight Delay Analysis",
+      description:
+        "Exploratory data analysis of flight delays, with data visualisation to show where and when delays occur.",
+      tags: [
+        { lang: "python", color: "#004782" },
+        { lang: "pandas", color: "#8700b0" },
+        { lang: "EDA", color: "#c47206" },
+        { lang: "data visualisation", color: "#00a100" },
+      ],
+      link: "",
+      code: "",
+      linkcolor: "white",
+    },
+    {
+      title: "Library Management System",
+      description: "A web application for managing a library, built with PHP.",
+      tags: [
+        { lang: "HTML", color: "#E34F26" },
+        { lang: "PHP", color: "#777BB4" },
+        { lang: "CSS", color: "#1572B6" },
+      ],
+      link: "",
+      code: "",
+      linkcolor: "white",
+    },
+    // POS / ERP Project and Task Management System: add the real features and tech here, then they will show up.
+  ],
+};
 
+// Planned cybersecurity projects. Change "planned" to "in progress" or "completed" only with proof, and add the link.
+const planned = { lang: "planned", color: "#c47206" };
+const labcards = {
+  list: [
     {
-      title: "Voice Gender Detection",
-      img_path: "voice.gif",
-      description:
-        "A streamlit webapp which detects user's gender and emotion based on realtime audio input.",
-      tags: [
-        {
-          lang: "ongoing",
-          color: "red",
-        },
-        {
-          lang: "python",
-          color: "#004782",
-        },
-        {
-          lang: "matplotlib",
-          color: "#c47206",
-        },
-        {
-          lang: "tensorflow",
-          color: "#4257f5",
-        },
-        {
-          lang: "Streamlit",
-          color: "#ff4b4b",
-        },
-      ],
+      title: "SOC Home Lab: SIEM Monitoring and Threat Detection",
+      description: "A home lab using Wazuh to collect logs, monitor alerts and detect threats.",
+      tags: [planned, { lang: "Wazuh", color: "#004782" }, { lang: "SIEM", color: "#820032" }],
       link: "",
       code: "",
       linkcolor: "white",
     },
     {
-      title: "NeuralViz",
-      img_path: "neural.gif",
-      description:
-        "A webapp to visualize Neural Networks based on no. of layers and neurons, calculate Loss and understand math behind Back Propagation algo.",
-      tags: [
-        {
-          lang: "python",
-          color: "#004782",
-        },
-        {
-          lang: "numpy",
-          color: "#8700b0",
-        },
-        {
-          lang: "matplotlib",
-          color: "#c47206",
-        },
-        {
-          lang: "Streamlit",
-          color: "#ff4b4b",
-        },
-        {
-          lang: "Heroku",
-          color: "#3c0095",
-        },
-      ],
-      link: "https://neuralviz.herokuapp.com/",
-      code: "https://github.com/rohankokkula/neuralviz",
-      linkcolor: "white",
-    },
-    {
-      title: "Semantic Search APP",
-      img_path: "project-03.png",
-      description:
-        "Demo of OpenAI's GPT-3 model on Semantic search using streamlit.",
-      tags: [
-        {
-          lang: "ongoing",
-          color: "red",
-        },
-        {
-          lang: "Streamlit",
-          color: "#ff4b4b",
-        },
-      ],
+      title: "Phishing Email Detection and Investigation",
+      description: "Investigating phishing emails and documenting how to spot and report them.",
+      tags: [planned, { lang: "email analysis", color: "#004782" }],
       link: "",
       code: "",
       linkcolor: "white",
     },
     {
-      title: "Youtube Thumbnail Generator & AutoUploader",
-      img_path: "project-02.png",
-      description:
-        "A python streamlit webapp to automate generating & uploading youtube thumbnails using Youtube v3 API",
-      tags: [
-        {
-          lang: "internal project",
-          color: "red",
-        },
-        {
-          lang: "youtube v3 api",
-          color: "red",
-        },
-      ],
+      title: "Network Traffic Analysis",
+      description: "Analysing captured network traffic to identify suspicious activity.",
+      tags: [planned, { lang: "Wireshark", color: "#004782" }],
       link: "",
       code: "",
       linkcolor: "white",
     },
-
     {
-      title: "Newsearcher",
-      img_path: "news.gif",
-      description:
-        "Enter your search keyword and get a summary of news weblinks with images without actually opening the links.",
-      tags: [
-        {
-          lang: "python",
-          color: "#004782",
-        },
-        {
-          lang: "newspaper3k",
-          color: "#303030",
-        },
-        {
-          lang: "Streamlit",
-          color: "#ff4b4b",
-        },
-        {
-          lang: "nltk",
-          color: "#051c61",
-        },
-      ],
-      link: "https://newsearcher.herokuapp.com/",
-      code: "https://github.com/rohankokkula/Newsearcher",
-      linkcolor: "white",
-    },
-    {
-      title: "ActiWeight",
-      img_path: "acti.gif",
-      description:
-        "ActiWeight is an Interactive Visualizer for understanding intuition behind 10 Activation Functions used in Neural Networks.",
-      tags: [
-        {
-          lang: "python",
-          color: "#004782",
-        },
-        {
-          lang: "matplotlib",
-          color: "#c47206",
-        },
-        {
-          lang: "Streamlit",
-          color: "#ff4b4b",
-        },
-        {
-          lang: "Heroku",
-          color: "#3c0095",
-        },
-      ],
-      link: "https://www.youtube.com/watch?v=2vk9lQuX_1Q",
-      code: "https://github.com/rohankokkula/Actiweight",
+      title: "Python-Based Threat Intelligence and Alert Enrichment",
+      description: "Using Python to enrich alerts with threat intelligence data.",
+      tags: [planned, { lang: "python", color: "#004782" }],
+      link: "",
+      code: "",
       linkcolor: "white",
     },
   ],
 };
 
+// Experience & Education page. Empty date strings are fine; add dates when you have them.
 const resumeleft = {
   left: {
     title: ["Experience"],
     data: [
       {
-        title: "Data Analytics and Visualization Intern",
-        subtitle: "Accenture",
-        date: "April 2024 - May 2024",
+        title: "Real-Time Data Monitoring Analyst",
+        subtitle: "Interspence Solutions LLP",
+        date: "September 2026 - Present",
         content: [
-          "Completed a simulation focused on advising a hypothetical social media client as a Data Analyst at Accenture",
-          "Cleaned, modelled and analyzed 7 datasets to uncover insights into content trends to inform strategic decisions",
-          "Prepared a PowerPoint deck and video presentation to communicate key insights for the client and internal stakeholders",
+          "Monitor real-time dashboards and operational data",
+          "Identify unusual patterns, data anomalies, errors and alerts",
+          "Perform initial troubleshooting for issues within my assigned scope",
+          "Escalate unresolved or higher-level issues to Tier 1 support",
+          "Maintain data accuracy, support operational workflows and track issues against required timelines",
+          "Built iDetect, an internal applet for data error checking now used by my team (see Projects)",
         ],
       },
       {
-        title: "Solution Architecture Intern",
-        subtitle: "AWS",
-        date: "Dec 2023 - Jan 2024",
+        title: "Research Analyst",
+        subtitle: "Contexio / Rein Labs",
+        date: "", // add dates
         content: [
-          "Described my proposed architecture in plain language ensuring my client understood how it works and how costs will be calculated for it",
-          "Designed and simple and scalable hosting architecture based on Elastic Beanstalk for a client experiencing significant growth and slow response time",
+          "Validated and categorised ecommerce products, including Target.com category restructuring and Walmart.com international product mapping",
+          "Compared product information across sources and classified matches as exact, incorrect or uncertain",
+          "Worked with Excel, Python, Pandas, BeautifulSoup and CMS tools",
         ],
       },
       {
-        title: "Software Engineering Intern",
-        subtitle: "J.P. Morgan Chase&Co",
-        date: "Dec 2023 - Jan 2024",
+        title: "Support / Back Office", // confirm exact job title
+        subtitle: "LG India Service Centre",
+        date: "", // add dates
         content: [
-          "Set up a local dev environment by downloading the necessary files, tools and dependencies.",
-          "Fixed broken files in the repository to make web application output correctly.",
-          "Used JPMorgan Chase’s open source library called Perspective to generate a live graph that displays a data feed in a clear and visually appealing way for traders to monitor",
+          "Coordinated customer and service requests, including engineer allocation",
+          "Maintained inventory and Excel records",
+          "Handled warehouse maintenance, defective parts, product returns and accessory support",
+        ],
+      },
+      {
+        title: "Red Filmss Production", // add your job title in subtitle
+        subtitle: "",
+        date: "", // add dates
+        content: [
+          "Developed the production's website",
+          "Managed Instagram and YouTube accounts and published content",
+          "Supported media work with basic video editing and drone footage capture",
         ],
       },
     ],
@@ -468,54 +267,41 @@ const resumeright = {
       title: ["Education"],
       data: [
         {
-          title: "Bachelor of Sciecne Speciality in Computer Science",
+          title: "Data Science & Data Analytics",
+          subtitle: "Course",
+          date: "Completed September 2026",
+          content: [],
+        },
+        {
+          title: "Bachelor of Science in Computer Science",
           subtitle: "D.B.J College Chiplun, University Of Mumbai",
           date: "2021 - 2024",
-          content: ["CGPA: __/10"],
+          content: ["CGPA: 8.14"],
         },
         {
           title: "Higher Secondary Certificate [HSC]",
           subtitle: "D.B.J College Chiplun",
           date: "2019 - 2021",
-          content: ["Precentage: 82.50%"],
+          content: ["Percentage: 82.5%"],
+        },
+        {
+          title: "Secondary School Certificate [SSC]",
+          subtitle: "",
+          date: "",
+          content: ["Percentage: 72.83%"],
         },
       ],
     },
-    // {
-    //   title: ["Ranks and Achivements"],
-    //   data: [
-    //     {
-    //       title: "Ranks",
-    //       content: [
-    //         "#135/854 in Summer Analytics Kaggle Competition by IITG",
-    //         "#113/5064 in CV-NLP Hackathon by HackerEarth",
-    //       ],
-    //     },
-    //     {
-    //       title: "Achievements",
-    //       content: [
-    //         "Designing Team Head at ACM-VIT",
-    //         "5⭐ Gold Badges for Python & Problem Solving at HackerRank ",
-    //         "Tableau Analyst & Consumer Badge by Tableau Official",
-    //       ],
-    //     },
-    //   ],
-    // },
     {
-      title: ["Freelance Work"],
+      title: ["Achievements"],
       data: [
         {
-          title: "Consultancy Website",
-          subtitle: "kidsworldeducationconsultants.com",
+          title: "",
+          subtitle: "",
           content: [
-            "Created and hosted a website for consultancy providers in Kids Education Domain",
-          ],
-        },
-        {
-          title: "Portfolio Website",
-          subtitle: "pranavphulware.netlify.app",
-          content: [
-            "Built a personal Filmography portfolio for a friend and later hosted it at Netlify",
+            "Built iDetect, an internal data error-checking applet adopted by my team, cutting checking time by roughly 50%",
+            "Completed Data Science & Data Analytics training (September 2026)",
+            "Completed three Forage virtual experience programs with Accenture, JPMorgan Chase and AWS",
           ],
         },
       ],
@@ -523,115 +309,33 @@ const resumeright = {
   ],
 };
 
-//certificate cards
+//certificate cards. logo_path is optional (then the issuer name is shown). Dates are from the old portfolio.
 const certifications = {
   certifications: [
-    // {
-    //   title: "Tableau Analyst",
-    //   subtitle: "Tableau",
-    //   logo_path: "tabana-01.png",
-    //   certificate_link:
-    //     "https://www.credly.com/badges/2d43f401-7be0-407d-9a77-7477dda8cade/linked_in_profile",
-    //   alt_name: "Tableau",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Tableau Consumer",
-    //   subtitle: "Tableau",
-    //   logo_path: "tabcon-01.png",
-    //   certificate_link:
-    //     "https://www.credly.com/badges/e5befe7b-2eec-486f-b77e-bd2458c18b26/linked_in_profile",
-    //   alt_name: "Tableau",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Problem solving",
-    //   subtitle: "HackerRank",
-    //   logo_path: "problem-01.png",
-    //   certificate_link: "https://www.hackerrank.com/rohankokkula",
-    //   alt_name: "HackerRank",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Python",
-    //   subtitle: "HackerRank",
-    //   logo_path: "python-01.png",
-    //   certificate_link: "https://www.hackerrank.com/rohankokkula",
-    //   alt_name: "HackerRank",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Certificate of Merit",
-    //   subtitle: "Summer Analytics | IIT Guwahati",
-    //   logo_path: "iitg-01.png",
-    //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/verify/22MTSSC5WDTM",
-    //   alt_name: "IITG",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Tableau Desktop Qualified Associate",
-    //   subtitle: "SimpliLearn",
-    //   logo_path: "simplilearn-01.png",
-    //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/verify/22MTSSC5WDTM",
-    //   alt_name: "Simplilearn",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Question Generation using Transformers",
-    //   subtitle: "Udemy",
-    //   logo_path: "udemy-01.png",
-    //   certificate_link:
-    //     "https://www.udemy.com/certificate/UC-b17c4c21-91e3-4f8b-b9c2-259468910985/",
-    //   alt_name: "Udemy",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Machine Learning",
-    //   subtitle: "Stanford University",
-    //   logo_path: "coursera-01.png",
-    //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/verify/22MTSSC5WDTM",
-    //   alt_name: "Stanford University",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Data Visualization",
-    //   subtitle: "University of Michigan",
-    //   logo_path: "coursera-01.png",
-    //   certificate_link:
-    //     "https://www.coursera.org/account/accomplishments/verify/22MTSSC5WDTM",
-    //   alt_name: "University of Michigan",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Data Scientist Career Track",
-    //   subtitle: "DataCamp",
-    //   logo_path: "datacamp-01.png",
-    //   certificate_link:
-    //     "https://www.datacamp.com/statement-of-accomplishment/track/29f2ddab3fbfd0a470713a19c729c0f9d89c88aa",
-    //   alt_name: "DataCamp",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "PowerBI Masters",
-    //   subtitle: "iNeuron.ai",
-    //   logo_path: "ineuron-01.png",
-    //   certificate_link:
-    //     "https://academy.ineuron.ai/certificates/downloads/PB009929.pdf",
-    //   alt_name: "HackerRank",
-    //   color_code: "#000000",
-    // },
-    // {
-    //   title: "Tableau Masters",
-    //   subtitle: "iNeuron.ai",
-    //   logo_path: "ineuron-01.png",
-    //   certificate_link:
-    //     "https://academy.ineuron.ai/certificates/downloads/TB000634.pdf",
-    //   alt_name: "HackerRank",
-    //   color_code: "#000000",
-    // },
+    {
+      title: "Data Analytics & Visualization",
+      subtitle: "Accenture · Forage virtual experience · Apr-May 2024",
+      issuer: "Accenture",
+      certificate_link: "",
+      alt_name: "Accenture",
+      color_code: "#6a00b8",
+    },
+    {
+      title: "Software Engineering",
+      subtitle: "JPMorgan Chase · Forage virtual experience · Dec 2023-Jan 2024",
+      issuer: "JPMorgan Chase",
+      certificate_link: "",
+      alt_name: "JPMorgan Chase",
+      color_code: "#1c3f6e",
+    },
+    {
+      title: "Solutions Architecture",
+      subtitle: "AWS · Forage virtual experience · Dec 2023-Jan 2024",
+      issuer: "AWS",
+      certificate_link: "",
+      alt_name: "AWS",
+      color_code: "#232f3e",
+    },
   ],
 };
 
@@ -641,15 +345,15 @@ const contactPageData = {
     title: "Contact Me",
     profile_image_path: "contact.jpg",
     description:
-      "I am available . You can message me, I will reply within 24 hours. I can help you with ML, AI, React, Cloud and Opensource Development.",
+      "I'm open to Data Analyst, Data Operations, IT Support, Monitoring Analyst and entry-level SOC Analyst roles. Send me an email or connect on LinkedIn.",
   },
   addressSection: {
-    title: "Address",
-    subtitle: "Mumbai,400070",
+    title: "Location",
+    subtitle: "Mumbai, Maharashtra, India",
   },
   phoneSection: {
-    title: "Phone Number",
-    subtitle: "+91 8484064751",
+    title: "Email",
+    subtitle: "mehrajdalvi16@gmail.com",
   },
 };
 
@@ -658,46 +362,36 @@ const socialMediaLinks = [
   {
     name: "Github",
     link: "https://github.com/mehrajdalvi16",
-    iconifyClassname: "simple-icons:hackerrank",
-    fontAwesomeIcon: "fa-github", // Reference https://fontawesome.com/icons/github?style=brands
-    backgroundColor: "#181717", // Reference https://simpleicons.org/?q=github
+    fontAwesomeIcon: "fa-github",
+    backgroundColor: "#181717",
   },
   {
     name: "LinkedIn",
-    link: "https://www.linkedin.com/in/mehraj-dalvi-920804254/",
-    fontAwesomeIcon: "fa-linkedin-in", // Reference https://fontawesome.com/icons/linkedin-in?style=brands
-    backgroundColor: "#0077B5", // Reference https://simpleicons.org/?q=linkedin
+    link: "https://linkedin.com/in/mehrajdalvi",
+    fontAwesomeIcon: "fa-linkedin-in",
+    backgroundColor: "#0077B5",
   },
-  // {
-  //   name: "YouTube",
-  //   link: "https://www.youtube.com/c/rohanalytics",
-  //   fontAwesomeIcon: "fa-youtube", // Reference https://fontawesome.com/icons/youtube?style=brands
-  //   backgroundColor: "#FF0000", // Reference https://simpleicons.org/?q=youtube
-  // },
   {
     name: "Gmail",
     link: "mailto:mehrajdalvi16@gmail.com",
-    fontAwesomeIcon: "fa-google", // Reference https://fontawesome.com/icons/google?style=brands
-    backgroundColor: "#D14836", // Reference https://simpleicons.org/?q=gmail
+    fontAwesomeIcon: "fa-google",
+    backgroundColor: "#D14836",
   },
-  // {
-  //   name: "Instagram",
-  //   link: "https://www.instagram.com/soberohan/",
-  //   fontAwesomeIcon: "fa-instagram", // Reference https://fontawesome.com/icons/instagram?style=brands
-  //   backgroundColor: "#E4405F", // Reference https://simpleicons.org/?q=instagram
-  // },
 ];
 
 export {
   settings,
   seo,
   greeting,
+  about,
   socialMediaLinks,
   skills,
   competitiveSites,
   projectsHeader,
+  labsHeader,
   contactPageData,
   projectcards,
+  labcards,
   certifications,
   resumeleft,
   resumeright,
