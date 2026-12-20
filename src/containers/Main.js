@@ -8,12 +8,7 @@ import Projects from "../pages/projects/Projects";
 import { settings } from "../portfolio.js";
 import { createBrowserHistory } from "history";
 
-import ReactGA from "react-ga";
 export const history = createBrowserHistory();
-history.listen((location) => {
-  ReactGA.pageview(location.pathname);
-  console.log(location.pathname);
-});
 
 export default class Main extends Component {
   render() {
